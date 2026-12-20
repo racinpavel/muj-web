@@ -1,11 +1,44 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="cs">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+  <meta charset="UTF-8">
+  <title>Posilovna - Úvod</title>
 </head>
 <body>
-    
+ <!-- Sémantické elementy jako header, nav, main a footer dávají stránce jasný význam pro prohlížeče, vyhledávače i čtečky pro nevidomé. Usnadňují orientaci v kódu i struktuře webu, i když bez CSS vypadají stejně. -->
+<header>
+  <h1>Posilovna Diamond Gym</h1>
+  <nav>
+    <a href="index.html">Úvod</a> |
+    <a href="treninky.html">Tréninky</a> |
+    <a href="kontakt.html">Kontakt</a>
+  </nav>
+</header>
+  <main>
+    <h2>Vítejte</h2>
+    <p>Malá posilovna pro začátečníky i pokročilé.</p>
+    <p>Máme činky, stroje i prostor na protažení.</p>
+
+    <h2>Co tu je</h2>
+    <ul>
+      <li>činky a osy</li>
+      <li>běžecké pásy</li>
+      <li>poradenství</li>
+    </ul>
+
+    <img src="img/posilovna.webp" alt="Vzhled posilovny">
+
+    <h2>Ukázka z posilovny</h2>
+    <!-- Atribut controls zobrazí tlačítka přehrávání, bez něj by video nešlo spustit -->
+    <video src="media/posilovna.mp4" controls></video>
+  </main>
+
+  <footer>
+    <p><a href="mailto:pavelracincz@gmail.com">Napiš nám e-mail</a></p>
+    <p>
+      <a href="https://diamondposilovna.com" target="_blank">Stranka</a> |
+      <a href="https://veinygalaxy.shop/en/" target="_blank">Sponzor</a>
+    </p>
+  </footer>
 </body>
 </html>
